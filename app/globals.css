@@ -39,7 +39,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px soli
 .hero { padding-top: 5rem; padding-bottom: 5.8rem; text-align: center; }
 .hero-intro { display: grid; justify-items: center; gap: .75rem; }
 .hero-intro p { margin: .15rem 0 0; }
-.portrait { width: 168px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
+.portrait { width: 168px; height: 168px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
 .intro-link { color: #d86564; font-weight: 700; }
 .hero h1 { max-width: 930px; margin: 3.6rem auto 0; font-size: clamp(3rem,5.3vw,4.7rem); font-weight: 400; line-height: 1.13; letter-spacing: -.03em; }
 
@@ -98,7 +98,7 @@ footer nav { display: flex; gap: 1.75rem; }
   .mobile-nav nav { position: absolute; top: 2.4rem; right: 0; min-width: 160px; display: grid; background: white; border: 1px solid var(--line); box-shadow: 0 12px 25px rgba(0,0,0,.12); }
   .mobile-nav nav a { padding: .75rem 1rem; text-decoration: none; }
   .hero { padding-top: 3.25rem; padding-bottom: 4.5rem; }
-  .portrait { width: 140px; }
+  .portrait { width: 140px; height: 140px; }
   .hero h1 { margin-top: 2.6rem; font-size: clamp(2.6rem,11vw,4rem); }
   .projects-section h2, .stories-section > h2, .community-section h2, .awards-section h2, .testimonials-section h2 { margin-bottom: 2.5rem; font-size: 2.35rem; }
   .project-grid { grid-template-columns: 1fr; gap: 3.2rem; }
