@@ -1,0 +1,113 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+:root {
+  --ink: #151515;
+  --coral: #e97672;
+  --charcoal: #626262;
+  --line: #e8e8e8;
+  --shell: 1180px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration-color: currentColor; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--coral); outline-offset: 4px; }
+
+.section-shell { width: min(calc(100% - 8vw), var(--shell)); margin-inline: auto; }
+.skip-link { position: fixed; left: 1rem; top: 1rem; z-index: 100; transform: translateY(-180%); background: var(--ink); color: white; padding: .65rem 1rem; }
+.skip-link:focus { transform: translateY(0); }
+
+.site-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.98); box-shadow: 0 7px 15px rgba(0,0,0,.12); }
+.header-inner { min-height: 166px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.7rem; }
+.brand-logo { width: 377px; }
+.desktop-nav { display: flex; align-items: center; gap: 3.25rem; font-size: 18px; }
+.desktop-nav a { text-decoration: none; }
+.desktop-nav a[aria-current='page'] { border-bottom: 1px solid var(--ink); }
+.mobile-nav { display: none; }
+
+.hero { padding-top: 5rem; padding-bottom: 5.8rem; text-align: center; }
+.hero-intro { display: grid; justify-items: center; gap: .75rem; }
+.hero-intro p { margin: .15rem 0 0; }
+.portrait { width: 168px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
+.intro-link { color: #d86564; font-weight: 700; }
+.hero h1 { max-width: 930px; margin: 3.6rem auto 0; font-size: clamp(3rem,5.3vw,4.7rem); font-weight: 400; line-height: 1.13; letter-spacing: -.03em; }
+
+.projects-section { overflow: hidden; padding: .8rem 0 7rem; }
+.projects-section h2, .stories-section > h2, .community-section h2, .awards-section h2, .testimonials-section h2 {
+  margin: 0 0 4rem; text-align: center; font-size: clamp(2.4rem,4vw,3.1rem); font-weight: 400; line-height: 1.15; letter-spacing: -.025em;
+}
+.project-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 3rem 1.25rem; }
+.project-card { display: flex; flex-direction: column; }
+.project-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border: 1px solid var(--line); }
+.project-card h3 { margin: 1rem 0 .45rem; font-size: 1.55rem; font-weight: 400; line-height: 1.25; }
+.project-card p { margin: 0 0 1.25rem; color: #2d2d2d; }
+.project-card .project-link { align-self: flex-start; margin-top: auto; min-width: min(208px,100%); background: var(--coral); color: white; padding: .9rem 1.25rem; text-align: center; text-decoration: none; text-transform: uppercase; font-size: .84rem; font-weight: 700; }
+
+.testimonials-section { position: relative; overflow: hidden; background: var(--charcoal); color: white; padding: 9rem 0 11rem; }
+.testimonials-section::after { content: ''; position: absolute; left: -3%; right: -3%; bottom: -44px; height: 72px; border-radius: 50%; background: white; }
+.testimonial-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 5rem; }
+.testimonial-grid figure { margin: 0; }
+.testimonial-grid blockquote { margin: 0 0 1.5rem; font-size: 1.19rem; line-height: 1.5; }
+.testimonial-grid figcaption { font-size: .96rem; }
+
+.stories-section { padding-top: 9.5rem; padding-bottom: 9rem; }
+.story-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1.55rem; }
+.story-card img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+.story-card h3 { margin: 1.2rem 0 .65rem; font-size: 1.55rem; font-weight: 400; }
+.story-card h3 a { text-decoration: none; }
+.story-card p { margin: 0 0 1rem; color: #333; }
+.text-link { font-weight: 700; text-decoration: none; }
+
+.community-section { background: #f6f6f6; padding: 8rem 0; }
+.community-inner { max-width: 920px; }
+.community-card { max-width: 750px; margin: 0 auto; text-align: center; }
+.adp-logo { display: inline-block; margin-bottom: 2rem; color: #0e7c66; font-size: 2rem; font-weight: 800; letter-spacing: -.06em; text-decoration: none; }
+.adp-logo span { color: #eb6a54; }
+.community-card blockquote { margin: 0 0 1.8rem; font-size: 1.22rem; line-height: 1.65; }
+.community-card p { margin: .2rem 0; }
+.community-name { font-weight: 700; }
+
+.awards-section { padding-top: 7rem; padding-bottom: 8rem; }
+.awards-section img { width: min(100%,980px); margin: 0 auto; }
+
+footer { background: #202020; color: white; padding: 5.5rem 0; }
+.footer-inner { display: flex; align-items: flex-end; justify-content: space-between; gap: 3rem; }
+footer h2 { margin: 0 0 .8rem; font-size: 1.55rem; font-weight: 400; }
+footer p { margin: 0 0 .2rem; }
+footer nav { display: flex; gap: 1.75rem; }
+
+@media (max-width: 780px) {
+  .section-shell { width: min(calc(100% - 2.5rem),var(--shell)); }
+  .header-inner { min-height: 92px; flex-direction: row; justify-content: space-between; gap: 1rem; }
+  .brand-logo { width: min(255px,calc(100vw - 110px)); }
+  .desktop-nav { display: none; }
+  .mobile-nav { display: block; position: relative; }
+  .mobile-nav summary { list-style: none; cursor: pointer; font-size: .9rem; text-transform: uppercase; }
+  .mobile-nav summary::-webkit-details-marker { display: none; }
+  .mobile-nav nav { position: absolute; top: 2.4rem; right: 0; min-width: 160px; display: grid; background: white; border: 1px solid var(--line); box-shadow: 0 12px 25px rgba(0,0,0,.12); }
+  .mobile-nav nav a { padding: .75rem 1rem; text-decoration: none; }
+  .hero { padding-top: 3.25rem; padding-bottom: 4.5rem; }
+  .portrait { width: 140px; }
+  .hero h1 { margin-top: 2.6rem; font-size: clamp(2.6rem,11vw,4rem); }
+  .projects-section h2, .stories-section > h2, .community-section h2, .awards-section h2, .testimonials-section h2 { margin-bottom: 2.5rem; font-size: 2.35rem; }
+  .project-grid { grid-template-columns: 1fr; gap: 3.2rem; }
+  .testimonials-section { padding: 6rem 0 8rem; }
+  .testimonial-grid, .story-grid { grid-template-columns: 1fr; gap: 3.2rem; }
+  .stories-section, .community-section, .awards-section { padding-top: 6rem; padding-bottom: 6rem; }
+  .footer-inner { align-items: flex-start; flex-direction: column; }
+  footer nav { flex-wrap: wrap; }
+}
+
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
